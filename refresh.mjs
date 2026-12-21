@@ -20,7 +20,7 @@ export function valid(key, feed) {
       !Array.isArray(feed.events) || feed.events.length > 1500) return false
   const ids = new Set()
   for (const e of feed.events) {
-    if (!e || !e.title?.trim() || !e.id || ids.has(e.id) || e.source !== key ||
+    if (!e || typeof e.title!=='string' || !e.title.trim() || !e.id || ids.has(e.id) || e.source !== key ||
         !Object.entries(e).every(([k,v]) => fields.has(k) && typeof v === 'string' && v.length <= 1024) ||
         !['official','community','unknown'].includes(e.kind) || !validDate(e.date) ||
         (e.end && (!validDate(e.end) || e.end < e.date)) ||
@@ -45,7 +45,12 @@ export async function collect(previous, sources=providers, pause=()=>sleep(4000)
         // future appointments unless we get a recognizable schedule again.
         if (!events.length && prior.events.some(e=>(e.end || e.date)>=today)) throw Error('Unexpected empty source')
         return [key,feed,true]
-      } catch {
+      } catch (error) {
+        if (sources===providers) {
+          const reason = /^(KSGB |QueueX |X Knights |Atlas |Invalid events|Unexpected empty source)/.test(error?.message)
+            ? error.message : (error?.cause?.code || error?.name || 'unavailable')
+          console.log('Calendar check',key,attempt+1,String(reason).replace(/[^a-z0-9 _-]/gi,'').slice(0,80))
+        }
         if (!attempt) await pause()
       }
     }

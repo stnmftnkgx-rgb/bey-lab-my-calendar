@@ -8,7 +8,7 @@ const event={source:'ksgb',title:'Example',kind:'official',id:'demo',date:'2099-
 test('reject incorrect source links, dates and unexpected fields',()=>{
   const check=e=>valid('ksgb',{checked:new Date().toISOString(),events:[e]})
   assert(check(event))
-  for(const v of [null,{...event,signup:'https://example.org/'},{...event,source:'extra'},
+  for(const v of [null,{...event,title:73},{...event,signup:'https://example.org/'},{...event,source:'extra'},
     {...event,date:'2027-02-29'},{...event,time:'25:33'},{...event,profile:'x'}]) assert(!check(v))
 })
 test('no source is replaced when all checks fail',async()=>{

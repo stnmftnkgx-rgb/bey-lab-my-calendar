@@ -51,6 +51,7 @@ export async function collect(previous, sources=providers, pause=()=>sleep(4000)
             ? error.message : (error?.cause?.code || error?.name || 'unavailable')
           console.log('Calendar check',key,attempt+1,String(reason).replace(/[^a-z0-9 _-]/gi,'').slice(0,80))
         }
+        if (/HTTP (401|403|429)$/.test(error?.message)) break
         if (!attempt) await pause()
       }
     }

@@ -147,7 +147,14 @@ export function parseKsgb(html: string): MyEvent[] {
 }
 
 export async function ksgbMy(): Promise<MyEvent[]> {
-  const res = await fetch(ksgbUrl, { redirect: 'manual', headers: { Accept: 'text/html' }, signal: AbortSignal.timeout(9000) })
+  const res = await fetch(ksgbUrl, {
+    redirect: 'manual',
+    headers: {
+      Accept: 'text/html',
+      'User-Agent': 'BeyLabCalendar/1.0 (+https://github.com/stnmftnkgx-rgb/bey-lab-my-calendar)',
+    },
+    signal: AbortSignal.timeout(12000),
+  })
   if (!res.ok) throw Error('KSGB HTTP ' + res.status)
   return parseKsgb(await res.text())
 }

@@ -1,0 +1,7 @@
+{
+  "name": "my-public-beyblade-calendar",
+  "type": "module",
+  "private": true,
+  "engines": {"node": ">=24"},
+  "scripts": {"test":"node --test test.mjs","refresh":"node refresh.mjs"}
+}

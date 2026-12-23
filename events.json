@@ -472,23 +472,8 @@
     ]
   },
   "queuex": {
-    "checked": "2026-12-22T03:22:56.013Z",
+    "checked": "2026-12-23T02:33:31.908Z",
     "events": [
-      {
-        "id": "queuex-261222-lf",
-        "source": "queuex",
-        "kind": "community",
-        "title": "261222 LF COLLECTIBLES Tournament",
-        "date": "2026-12-22",
-        "time": "20:30",
-        "url": "https://queuex.co/261222-lf",
-        "venue": "3A-01, Dataran Pelangi Utama, PJU 6A, Jln Masjid, Bandar Utama",
-        "organizer": "LF COLLECTIBLES",
-        "format": "Swiss → Top 8 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/261222-lf",
-        "fee": "Paid"
-      },
       {
         "id": "queuex-winter-solstice",
         "source": "queuex",
@@ -505,6 +490,35 @@
         "signup": "https://queuex.co/winter-solstice",
         "fee": "RM20 / RM35 (2)",
         "note": "Check-in 19:30, game 20:30. 3-on-3. Takara Tomy only."
+      },
+      {
+        "id": "queuex-reiplay-2",
+        "source": "queuex",
+        "kind": "community",
+        "title": "REIPLAY “RAREBEYGETBATTLE” TOURNAMENT",
+        "date": "2026-12-23",
+        "time": "20:30",
+        "url": "https://queuex.co/reiplay-2",
+        "venue": "Rei Play (Beyblade X), Jalan Denai Utama, Puchong, Selangor, Malaysia",
+        "state": "Selangor",
+        "organizer": "REIPLAY (Official B4 Store)",
+        "format": "Swiss → Top 8 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/reiplay-2",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-swiss-top-cut-a85hi1",
+        "source": "queuex",
+        "kind": "community",
+        "title": "Swiss + Top Cut",
+        "date": "2026-12-23",
+        "time": "20:30",
+        "url": "https://queuex.co/swiss-top-cut-a85hi1",
+        "venue": "SB BLADER BATTLE STATION, Jalan Tp-1, Taman Perdana, Sungai Besar, Selangor, Malaysia",
+        "state": "Selangor",
+        "organizer": "AxKiva",
+        "format": "Swiss → Top 8 Single Elimination"
       },
       {
         "id": "queuex-whunofficial241226",
@@ -621,6 +635,38 @@
         "fee": "Paid"
       },
       {
+        "id": "queuex-round-robin-g3ldbs",
+        "source": "queuex",
+        "kind": "community",
+        "title": "Round robin",
+        "date": "2026-12-25",
+        "time": "15:00",
+        "url": "https://queuex.co/round-robin-g3ldbs",
+        "venue": "Kangar Jaya Mall, Kangar Jaya, Kangar, Perlis, Malaysia",
+        "state": "Perlis",
+        "organizer": "ady skyhunters",
+        "format": "Round Robin → Top 8 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/round-robin-g3ldbs",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-swiss-top-cut-41tk6o",
+        "source": "queuex",
+        "kind": "community",
+        "title": "Swiss + Top Cut",
+        "date": "2026-12-25",
+        "time": "20:00",
+        "url": "https://queuex.co/swiss-top-cut-41tk6o",
+        "venue": "Mr. Pull TCG, Jalan Berkat 2, Taman Malim Jaya, Malacca, Malaysia",
+        "state": "Melaka",
+        "organizer": "EmoJr",
+        "format": "Swiss → Top 32 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/swiss-top-cut-41tk6o",
+        "fee": "Paid"
+      },
+      {
         "id": "queuex-tgf-christmas-cup",
         "source": "queuex",
         "kind": "community",
@@ -692,7 +738,7 @@
         "kind": "community",
         "title": "SharkinG Underground Tournament VOL.5",
         "date": "2026-12-29",
-        "time": "20:30",
+        "time": "20:20",
         "url": "https://queuex.co/sharking-5",
         "venue": "Poh Yep Cheras - CL DOOR SDN BHD",
         "state": "Kuala Lumpur",
@@ -706,7 +752,7 @@
     ]
   },
   "other": {
-    "checked": "2026-12-22T03:22:56.649Z",
+    "checked": "2026-12-23T02:33:33.734Z",
     "events": [
       {
         "id": "atlas-2026-12-23-beyblade-x-unofficial-23-dec",
@@ -801,7 +847,7 @@
     ]
   },
   "knights": {
-    "checked": "2026-12-22T03:22:55.584Z",
+    "checked": "2026-12-23T02:33:32.247Z",
     "events": [
       {
         "id": "xk-2026-12-19-x-knights-league-grand-final",

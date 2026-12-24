@@ -472,53 +472,23 @@
     ]
   },
   "queuex": {
-    "checked": "2026-12-23T02:33:31.908Z",
+    "checked": "2026-12-24T02:44:30.511Z",
     "events": [
       {
-        "id": "queuex-winter-solstice",
+        "id": "queuex-puchongs1",
         "source": "queuex",
         "kind": "community",
-        "title": "WINTER SOLSTICE × CHRISTMAS CUP Yeng Kee Noodle House Yulek Beyblade X",
-        "date": "2026-12-23",
-        "time": "20:15",
-        "url": "https://queuex.co/winter-solstice",
-        "venue": "Yeng Kee Noodle House, Jalan Kaskas, Cheras, Kuala Lumpur, Malaysia",
-        "state": "Kuala Lumpur",
-        "organizer": "Yeng Kee Noodle House Yulek 贤记面家",
-        "format": "Swiss → Top 16 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/winter-solstice",
-        "fee": "RM20 / RM35 (2)",
-        "note": "Check-in 19:30, game 20:30. 3-on-3. Takara Tomy only."
-      },
-      {
-        "id": "queuex-reiplay-2",
-        "source": "queuex",
-        "kind": "community",
-        "title": "REIPLAY “RAREBEYGETBATTLE” TOURNAMENT",
-        "date": "2026-12-23",
-        "time": "20:30",
-        "url": "https://queuex.co/reiplay-2",
-        "venue": "Rei Play (Beyblade X), Jalan Denai Utama, Puchong, Selangor, Malaysia",
+        "title": "⚔️ X KNIGHTS WEEKLY BATTLE @ PUCHONG SESSION 1",
+        "date": "2026-12-24",
+        "time": "19:30",
+        "url": "https://queuex.co/puchongs1",
+        "venue": "Hue Cafe Puchong, Taman Puchong Utama, Puchong, Selangor, Malaysia",
         "state": "Selangor",
-        "organizer": "REIPLAY (Official B4 Store)",
+        "organizer": "X KNIGHTS",
         "format": "Swiss → Top 8 Single Elimination",
         "status": "open",
-        "signup": "https://queuex.co/reiplay-2",
+        "signup": "https://queuex.co/puchongs1",
         "fee": "Paid"
-      },
-      {
-        "id": "queuex-swiss-top-cut-a85hi1",
-        "source": "queuex",
-        "kind": "community",
-        "title": "Swiss + Top Cut",
-        "date": "2026-12-23",
-        "time": "20:30",
-        "url": "https://queuex.co/swiss-top-cut-a85hi1",
-        "venue": "SB BLADER BATTLE STATION, Jalan Tp-1, Taman Perdana, Sungai Besar, Selangor, Malaysia",
-        "state": "Selangor",
-        "organizer": "AxKiva",
-        "format": "Swiss → Top 8 Single Elimination"
       },
       {
         "id": "queuex-whunofficial241226",
@@ -550,6 +520,21 @@
         "format": "Swiss → Top 16 Single Elimination",
         "status": "open",
         "signup": "https://queuex.co/open-tournament-copy",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-261224-lf",
+        "source": "queuex",
+        "kind": "community",
+        "title": "261224 LF COLLECTIBLES Tournament",
+        "date": "2026-12-24",
+        "time": "20:30",
+        "url": "https://queuex.co/261224-lf",
+        "venue": "3A-01, Dataran Pelangi Utama, PJU 6A, Jln Masjid, Bandar Utama",
+        "organizer": "LF COLLECTIBLES",
+        "format": "Swiss → Top 8 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/261224-lf",
         "fee": "Paid"
       },
       {
@@ -619,6 +604,36 @@
         "note": "Organizer requests WhatsApp registration via the event page. No Hasbro or metal Bits."
       },
       {
+        "id": "queuex-puchongs2",
+        "source": "queuex",
+        "kind": "community",
+        "title": "⚔️ X KNIGHTS WEEKLY BATTLE @ PUCHONG SESSION 2",
+        "date": "2026-12-24",
+        "time": "21:00",
+        "url": "https://queuex.co/puchongs2",
+        "venue": "Hue Cafe Puchong, Taman Puchong Utama, Puchong, Selangor, Malaysia",
+        "state": "Selangor",
+        "organizer": "X KNIGHTS",
+        "format": "Swiss → Top 8 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/puchongs2",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-puchongfinal",
+        "source": "queuex",
+        "kind": "community",
+        "title": "⚔️ X KNIGHTS WEEKLY BATTLE @ PUCHONG FINAL STAGE",
+        "date": "2026-12-24",
+        "time": "22:30",
+        "url": "https://queuex.co/puchongfinal",
+        "venue": "Hue Cafe Puchong, Taman Puchong Utama, Puchong, Selangor, Malaysia",
+        "state": "Selangor",
+        "organizer": "X KNIGHTS",
+        "format": "Single Elimination",
+        "status": "closed"
+      },
+      {
         "id": "queuex-gaias1official251226",
         "source": "queuex",
         "kind": "unknown",
@@ -685,6 +700,38 @@
         "note": "No Hasbro or Rare Beys. Confirm the elimination format with the organizer."
       },
       {
+        "id": "queuex-swiss-top-cut-na352j",
+        "source": "queuex",
+        "kind": "community",
+        "title": "Boye Special Event : Vanish Lucifer",
+        "date": "2026-12-25",
+        "time": "20:30",
+        "url": "https://queuex.co/swiss-top-cut-na352j",
+        "venue": "The Jankerz HomeBase, Jalan Setia Tropika 1/28, Taman Setia Tropika, Johor Bahru, Johor, Malaysia",
+        "state": "Johor",
+        "organizer": "Boye Jankerz",
+        "format": "Swiss → Top 8 Swiss",
+        "status": "open",
+        "signup": "https://queuex.co/swiss-top-cut-na352j",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-swiss-top-cut-ogk2vf",
+        "source": "queuex",
+        "kind": "community",
+        "title": "Swiss + Top Cut",
+        "date": "2026-12-25",
+        "time": "20:30",
+        "url": "https://queuex.co/swiss-top-cut-ogk2vf",
+        "venue": "Dekõri Premium Café • Ipoh Soho, Jalan Sultan Iskandar, Ipoh, Perak, Malaysia",
+        "state": "Perak",
+        "organizer": "ARENA X GEARFORCE",
+        "format": "Swiss → Top 16 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/swiss-top-cut-ogk2vf",
+        "fee": "Paid"
+      },
+      {
         "id": "queuex-hoh-card-shop-x",
         "source": "queuex",
         "kind": "community",
@@ -716,6 +763,60 @@
         "fee": "Paid"
       },
       {
+        "id": "queuex-season-01-s1-under",
+        "source": "queuex",
+        "kind": "community",
+        "title": "Season 01 S1 Under 12 Tournament",
+        "date": "2026-12-27",
+        "time": "10:00",
+        "url": "https://queuex.co/season-01-s1-under",
+        "venue": "Bloomsvale Shopping Gallery, Jalan Puchong, Overseas Union Garden, Kuala Lumpur, Malaysia",
+        "state": "Kuala Lumpur",
+        "organizer": "KamiKami Hobbies & Collectibles",
+        "status": "open",
+        "signup": "https://queuex.co/season-01-s1-under"
+      },
+      {
+        "id": "queuex-season-01-s1-open",
+        "source": "queuex",
+        "kind": "community",
+        "title": "Season 01 S1 Open Tournament",
+        "date": "2026-12-27",
+        "time": "14:00",
+        "url": "https://queuex.co/season-01-s1-open",
+        "venue": "Bloomsvale Shopping Gallery, Jalan Puchong, Overseas Union Garden, Kuala Lumpur, Malaysia",
+        "state": "Kuala Lumpur",
+        "organizer": "KamiKami Hobbies & Collectibles",
+        "status": "open",
+        "signup": "https://queuex.co/season-01-s1-open"
+      },
+      {
+        "id": "queuex-swiss-top-cut-ctbg39",
+        "source": "queuex",
+        "kind": "community",
+        "title": "Swiss + Top Cut",
+        "date": "2026-12-27",
+        "time": "21:00",
+        "url": "https://queuex.co/swiss-top-cut-ctbg39",
+        "venue": "Medan Selera Indah Puteri, Jalan 4, Kampung Baru Lanjut, Sepang, Selangor, Malaysia",
+        "state": "Selangor",
+        "organizer": "AdamS"
+      },
+      {
+        "id": "queuex-pinkka2812",
+        "source": "queuex",
+        "kind": "community",
+        "title": "PinKKA 2026's Final Tournament",
+        "date": "2026-12-28",
+        "time": "20:15",
+        "url": "https://queuex.co/pinkka2812",
+        "venue": "Amerin, Persiaran Impian Indah, Kajang, Selangor, Malaysia",
+        "state": "Selangor",
+        "organizer": "PinKKA",
+        "status": "open",
+        "signup": "https://queuex.co/pinkka2812"
+      },
+      {
         "id": "queuex-legend-of-winter",
         "source": "queuex",
         "kind": "community",
@@ -726,7 +827,6 @@
         "venue": "Yeng Kee Noodle House, Jalan Kaskas, Cheras, Kuala Lumpur, Malaysia",
         "state": "Kuala Lumpur",
         "organizer": "Origin Gamers",
-        "format": "Swiss → Top 16 Single Elimination",
         "status": "open",
         "signup": "https://queuex.co/legend-of-winter",
         "fee": "RM19",
@@ -741,9 +841,7 @@
         "time": "20:20",
         "url": "https://queuex.co/sharking-5",
         "venue": "Poh Yep Cheras - CL DOOR SDN BHD",
-        "state": "Kuala Lumpur",
         "organizer": "SharkinG Underground Beyblade X Tournament",
-        "format": "Swiss → Top 16 Single Elimination",
         "status": "open",
         "signup": "https://queuex.co/sharking-5",
         "fee": "RM25",
@@ -752,23 +850,8 @@
     ]
   },
   "other": {
-    "checked": "2026-12-23T02:33:33.734Z",
+    "checked": "2026-12-24T02:44:31.372Z",
     "events": [
-      {
-        "id": "atlas-2026-12-23-beyblade-x-unofficial-23-dec",
-        "source": "other",
-        "kind": "community",
-        "title": "Beyblade X Unofficial Event",
-        "date": "2026-12-23",
-        "time": "20:00",
-        "state": "Selangor",
-        "venue": "Atlas Gamers, 54, Jalan SS21/62, Damansara Utama, 47400 Petaling Jaya, Selangor",
-        "organizer": "Atlas Gamers",
-        "fee": "RM10",
-        "url": "https://atlasgamers.com/product/beyblade-x-unofficial-23-dec/",
-        "signup": "https://atlasgamers.com/product/beyblade-x-unofficial-23-dec/",
-        "status": "open"
-      },
       {
         "id": "atlas-2026-12-30-beyblade-x-unofficial-30-dec",
         "source": "other",
@@ -847,7 +930,7 @@
     ]
   },
   "knights": {
-    "checked": "2026-12-23T02:33:32.247Z",
+    "checked": "2026-12-24T02:44:30.085Z",
     "events": [
       {
         "id": "xk-2026-12-19-x-knights-league-grand-final",

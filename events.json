@@ -472,88 +472,8 @@
     ]
   },
   "queuex": {
-    "checked": "2026-12-27T01:40:12.897Z",
+    "checked": "2026-12-28T02:13:21.779Z",
     "events": [
-      {
-        "id": "queuex-season-01-s1-under",
-        "source": "queuex",
-        "kind": "community",
-        "title": "Season 01 S1 Under 12 Tournament",
-        "date": "2026-12-27",
-        "time": "10:00",
-        "url": "https://queuex.co/season-01-s1-under",
-        "venue": "Bloomsvale Shopping Gallery, Jalan Puchong, Overseas Union Garden, Kuala Lumpur, Malaysia",
-        "state": "Kuala Lumpur",
-        "organizer": "KamiKami Hobbies & Collectibles",
-        "format": "Swiss → Top 8 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/season-01-s1-under",
-        "fee": "Paid"
-      },
-      {
-        "id": "queuex-reign-of-the-deep-2",
-        "source": "queuex",
-        "kind": "community",
-        "title": "Demon or Angel?",
-        "date": "2026-12-27",
-        "time": "13:00",
-        "url": "https://queuex.co/reign-of-the-deep-2",
-        "venue": "Wolf Studio, Jalan 11/108c, Midfields Square East, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-        "state": "Kuala Lumpur",
-        "organizer": "PEGASUS VANGUARD",
-        "format": "Swiss → Top 16 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/reign-of-the-deep-2",
-        "fee": "Paid"
-      },
-      {
-        "id": "queuex-season-01-s1-open",
-        "source": "queuex",
-        "kind": "community",
-        "title": "Season 01 S1 Open Tournament",
-        "date": "2026-12-27",
-        "time": "14:00",
-        "url": "https://queuex.co/season-01-s1-open",
-        "venue": "Bloomsvale Shopping Gallery, Jalan Puchong, Overseas Union Garden, Kuala Lumpur, Malaysia",
-        "state": "Kuala Lumpur",
-        "organizer": "KamiKami Hobbies & Collectibles",
-        "format": "Swiss → Top 16 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/season-01-s1-open",
-        "fee": "Paid"
-      },
-      {
-        "id": "queuex-isekai-hobby-kl-7",
-        "source": "queuex",
-        "kind": "community",
-        "title": "isekai hobby KL Swiss + Top Cut",
-        "date": "2026-12-27",
-        "time": "20:00",
-        "url": "https://queuex.co/isekai-hobby-kl-7",
-        "venue": "GM3A-25,26,27 GMBB, No. 2, Jalan Robertson, Bukit Bintang, 50150 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur",
-        "state": "Kuala Lumpur",
-        "organizer": "isekai hobby KL",
-        "format": "Swiss → Top 8 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/isekai-hobby-kl-7",
-        "fee": "Paid"
-      },
-      {
-        "id": "queuex-swiss-top-cut-kmv6y3",
-        "source": "queuex",
-        "kind": "community",
-        "title": "Swiss + Top Cut",
-        "date": "2026-12-27",
-        "time": "21:00",
-        "url": "https://queuex.co/swiss-top-cut-kmv6y3",
-        "venue": "Limbang, Sarawak, Malaysia",
-        "state": "Sarawak",
-        "organizer": "Baby Shark",
-        "format": "Swiss → Top 4 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/swiss-top-cut-kmv6y3",
-        "fee": "Free"
-      },
       {
         "id": "queuex-pj-ss2-x-knights",
         "source": "queuex",
@@ -583,22 +503,6 @@
         "format": "Swiss → Top 8 Single Elimination",
         "status": "open",
         "signup": "https://queuex.co/neo-ztoh-antak",
-        "fee": "Paid"
-      },
-      {
-        "id": "queuex-pinkka2812",
-        "source": "queuex",
-        "kind": "community",
-        "title": "PinKKA 2026's Final Tournament",
-        "date": "2026-12-28",
-        "time": "20:15",
-        "url": "https://queuex.co/pinkka2812",
-        "venue": "Amerin, Persiaran Impian Indah, Kajang, Selangor, Malaysia",
-        "state": "Selangor",
-        "organizer": "PinKKA",
-        "format": "Swiss → Top 8 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/pinkka2812",
         "fee": "Paid"
       },
       {
@@ -735,7 +639,7 @@
         "id": "queuex-swiss-top-cut-of7fsx",
         "source": "queuex",
         "kind": "community",
-        "title": "Swiss + Top Cut",
+        "title": "BEYBLADE S1 Event (with addition prize)",
         "date": "2026-12-29",
         "time": "20:30",
         "url": "https://queuex.co/swiss-top-cut-of7fsx",
@@ -764,6 +668,22 @@
         "fee": "Paid"
       },
       {
+        "id": "queuex-the-jankerz-night",
+        "source": "queuex",
+        "kind": "community",
+        "title": "The Jankerz Night Raid",
+        "date": "2026-12-29",
+        "time": "21:15",
+        "url": "https://queuex.co/the-jankerz-night",
+        "venue": "The Jankerz HomeBase, Jalan Setia Tropika 1/28, Taman Setia Tropika, Johor Bahru, Johor, Malaysia",
+        "state": "Johor",
+        "organizer": "The Jankerz",
+        "format": "Swiss → Top 8 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/the-jankerz-night",
+        "fee": "Paid"
+      },
+      {
         "id": "queuex-x-knights-weekly-3",
         "source": "queuex",
         "kind": "community",
@@ -773,7 +693,69 @@
         "url": "https://queuex.co/x-knights-weekly-3",
         "venue": "Flapdoodle Coffee, Jalan 2/125, Taman Desa Petaling, 吉隆坡马来西亚",
         "state": "Kuala Lumpur",
-        "organizer": "X KNIGHTS"
+        "organizer": "X KNIGHTS",
+        "format": "Single Elimination"
+      },
+      {
+        "id": "queuex-hoh-x-infin1xblade-1",
+        "source": "queuex",
+        "kind": "community",
+        "title": "H.O.H x Infin1xBlade Beyblade X Tournament #1",
+        "date": "2026-12-30",
+        "time": "20:30",
+        "url": "https://queuex.co/hoh-x-infin1xblade-1",
+        "venue": "H.O.H TCG, Old Klang Road, The Scott Garden, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "state": "Kuala Lumpur",
+        "organizer": "Infin1x AhBoy",
+        "format": "Swiss → Top 16 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/hoh-x-infin1xblade-1",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-pvg-new-year-cup-4",
+        "source": "queuex",
+        "kind": "community",
+        "title": "PVG NEW YEAR CUP(session 1)",
+        "date": "2027-01-01",
+        "time": "10:00",
+        "url": "https://queuex.co/pvg-new-year-cup-4",
+        "venue": "Wolf Studio, Jalan 11/108c, Midfields Square East, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "state": "Kuala Lumpur",
+        "organizer": "PEGASUS VANGUARD",
+        "format": "Swiss → Top 16 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/pvg-new-year-cup-4",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-pvg-new-year-2",
+        "source": "queuex",
+        "kind": "community",
+        "title": "PVG NEW YEAR CUP(session 2)",
+        "date": "2027-01-01",
+        "time": "14:00",
+        "url": "https://queuex.co/pvg-new-year-2",
+        "venue": "Wolf Studio, Jalan 11/108c, Midfields Square East, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "state": "Kuala Lumpur",
+        "organizer": "PEGASUS VANGUARD",
+        "format": "Swiss → Top 16 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/pvg-new-year-2",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-pvg-new-year-3",
+        "source": "queuex",
+        "kind": "community",
+        "title": "PVG NEW YEAR CUP(Grand Final)",
+        "date": "2027-01-01",
+        "time": "19:00",
+        "url": "https://queuex.co/pvg-new-year-3",
+        "venue": "Wolf Studio, Jalan 11/108c, Midfields Square East, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "state": "Kuala Lumpur",
+        "organizer": "PEGASUS VANGUARD",
+        "format": "Single Elimination"
       },
       {
         "id": "queuex-the-jankerz-20",
@@ -815,6 +797,20 @@
         "state": "Selangor",
         "organizer": "Novacup",
         "status": "closed"
+      },
+      {
+        "id": "queuex-emo_collision_beta",
+        "source": "queuex",
+        "kind": "community",
+        "title": "EMO Internal League_Collision_EP:Beta",
+        "date": "2027-01-05",
+        "time": "20:30",
+        "url": "https://queuex.co/emo_collision_beta",
+        "venue": "Craft Cafe, Cheras HQ, Jalan Menara Gading 1, Taman Connaught, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "state": "Kuala Lumpur",
+        "organizer": "EMO Z Adam",
+        "status": "open",
+        "signup": "https://queuex.co/emo_collision_beta"
       },
       {
         "id": "queuex-x-trilogy-cup-yeng-3",
@@ -861,7 +857,7 @@
     ]
   },
   "other": {
-    "checked": "2026-12-27T01:40:12.716Z",
+    "checked": "2026-12-28T02:13:22.272Z",
     "events": [
       {
         "id": "atlas-2026-12-30-beyblade-x-unofficial-30-dec",
@@ -941,7 +937,7 @@
     ]
   },
   "knights": {
-    "checked": "2026-12-27T01:40:12.360Z",
+    "checked": "2026-12-28T02:13:21.298Z",
     "events": [
       {
         "id": "xk-2026-12-19-x-knights-league-grand-final",

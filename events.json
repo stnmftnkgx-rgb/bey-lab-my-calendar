@@ -472,119 +472,19 @@
     ]
   },
   "queuex": {
-    "checked": "2026-12-28T02:13:21.779Z",
+    "checked": "2026-12-29T04:15:54.099Z",
     "events": [
       {
-        "id": "queuex-pj-ss2-x-knights",
+        "id": "queuex-single-elimin-7cirnk",
         "source": "queuex",
         "kind": "community",
-        "title": "PJ SS2 ⚔️ X KNIGHTS WEEKLY NIGHT BATTLE",
-        "date": "2026-12-28",
-        "time": "20:00",
-        "url": "https://queuex.co/pj-ss2-x-knights",
-        "venue": "Raku Matcha – New Ocean World PJ, New Ocean World Fine Food City, Jalan 19/1, Seksyen 19, 八打灵再也雪兰莪马来西亚",
-        "organizer": "X KNIGHTS",
-        "format": "Swiss → Top 8 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/pj-ss2-x-knights",
-        "fee": "Paid"
-      },
-      {
-        "id": "queuex-neo-ztoh-antak",
-        "source": "queuex",
-        "kind": "community",
-        "title": "Neo zTOH Antak Night!",
-        "date": "2026-12-28",
-        "time": "20:00",
-        "url": "https://queuex.co/neo-ztoh-antak",
-        "venue": "Decathlon shah alam",
-        "state": "Selangor",
-        "organizer": "Neo zTOH",
-        "format": "Swiss → Top 8 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/neo-ztoh-antak",
-        "fee": "Paid"
-      },
-      {
-        "id": "queuex-reiplay-4ban1bey",
-        "source": "queuex",
-        "kind": "community",
-        "title": "REIPLAY \"4BAN1BEY\" BEYBLADEX TOURNAMENT",
-        "date": "2026-12-28",
-        "time": "20:30",
-        "url": "https://queuex.co/reiplay-4ban1bey",
-        "venue": "Rei Play (Beyblade X), Jalan Denai Utama, Puchong, Selangor, Malaysia",
-        "state": "Selangor",
-        "organizer": "REIPLAY (Official B4 Store)",
-        "format": "Swiss → Top 16 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/reiplay-4ban1bey",
-        "fee": "Paid"
-      },
-      {
-        "id": "queuex-legend-of-winter",
-        "source": "queuex",
-        "kind": "community",
-        "title": "🪽 LEGEND OF WINTER WHITE 🪽",
-        "date": "2026-12-28",
-        "time": "20:30",
-        "url": "https://queuex.co/legend-of-winter",
-        "venue": "Yeng Kee Noodle House, Jalan Kaskas, Cheras, Kuala Lumpur, Malaysia",
-        "state": "Kuala Lumpur",
-        "organizer": "Origin Gamers",
-        "format": "Swiss → Top 16 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/legend-of-winter",
-        "fee": "RM19",
-        "note": "Check-in 19:30. Special White Blade and Silver Wolf rules apply."
-      },
-      {
-        "id": "queuex-mon-galaxy-81228",
-        "source": "queuex",
-        "kind": "unknown",
-        "title": "[Mon] Galaxy World PNG Branch X Team Emo Beyblade X G3 Tournament 281228",
-        "date": "2026-12-28",
-        "time": "20:30",
-        "url": "https://queuex.co/mon-galaxy-81228",
-        "venue": "Team Emo Enterprise, Jalan Baru, Bandar Perai Jaya, Perai, Penang, Malaysia",
-        "state": "Pulau Pinang",
-        "organizer": "TeamEmoEnterprise",
-        "format": "Swiss → Top 16 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/mon-galaxy-81228",
-        "fee": "Paid"
-      },
-      {
-        "id": "queuex-pvg-fallen-angel",
-        "source": "queuex",
-        "kind": "community",
-        "title": "PVG [Fallen Angel & Redemption]",
-        "date": "2026-12-28",
-        "time": "20:30",
-        "url": "https://queuex.co/pvg-fallen-angel",
-        "venue": "Stella Toy House, W.P, Jalan Jalil Jaya 1, Bukit Jalil, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-        "state": "Kuala Lumpur",
-        "organizer": "PEGASUS VANGUARD",
-        "format": "Swiss → Top 16 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/pvg-fallen-angel",
-        "fee": "Paid"
-      },
-      {
-        "id": "queuex-261228-titan-circuit",
-        "source": "queuex",
-        "kind": "community",
-        "title": "261228 Titan Circuit S1",
-        "date": "2026-12-28",
-        "time": "20:30",
-        "url": "https://queuex.co/261228-titan-circuit",
-        "venue": "15, Jalan Usahawan 2/1, Elmina Business Park, 47000 Sungai Buloh, Selangor",
-        "state": "Selangor",
-        "organizer": "Titan Circuit",
-        "format": "Swiss → Top 8 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/261228-titan-circuit",
-        "fee": "Paid"
+        "title": "Single elimination",
+        "date": "2026-12-29",
+        "time": "14:00",
+        "url": "https://queuex.co/single-elimin-7cirnk",
+        "venue": "Ar-Rahnu YaPeim",
+        "organizer": "TophX",
+        "format": "Single Elimination"
       },
       {
         "id": "queuex-session-1-desa",
@@ -636,6 +536,22 @@
         "fee": "Paid"
       },
       {
+        "id": "queuex-pvg-training",
+        "source": "queuex",
+        "kind": "community",
+        "title": "PVG TRAINING",
+        "date": "2026-12-29",
+        "time": "20:30",
+        "url": "https://queuex.co/pvg-training",
+        "venue": "Stella Toy House, W.P, Jalan Jalil Jaya 1, Bukit Jalil, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "state": "Kuala Lumpur",
+        "organizer": "PEGASUS VANGUARD",
+        "format": "Round Robin → Top 8 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/pvg-training",
+        "fee": "Paid"
+      },
+      {
         "id": "queuex-swiss-top-cut-of7fsx",
         "source": "queuex",
         "kind": "community",
@@ -649,6 +565,21 @@
         "format": "Swiss → Top 8 Single Elimination",
         "status": "open",
         "signup": "https://queuex.co/swiss-top-cut-of7fsx",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-261229-lf",
+        "source": "queuex",
+        "kind": "community",
+        "title": "261229 LF COLLECTIBLES Tournament",
+        "date": "2026-12-29",
+        "time": "20:30",
+        "url": "https://queuex.co/261229-lf",
+        "venue": "3A-01, Dataran Pelangi Utama, PJU 6A, Jln Masjid, Bandar Utama",
+        "organizer": "LF COLLECTIBLES",
+        "format": "Swiss → Top 8 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/261229-lf",
         "fee": "Paid"
       },
       {
@@ -697,6 +628,38 @@
         "format": "Single Elimination"
       },
       {
+        "id": "queuex-level-x-beyblade-26",
+        "source": "queuex",
+        "kind": "unknown",
+        "title": "Level X Beyblade X G3 30-12-26",
+        "date": "2026-12-30",
+        "time": "19:40",
+        "url": "https://queuex.co/level-x-beyblade-26",
+        "venue": "Malaysia, Selangor, Kajang, Metro Avenue, Jalan Metro Avenue 2, Dotdot Cici Gift & Stationery 豆豆希希文具礼品屋",
+        "state": "Selangor",
+        "organizer": "YK Cine",
+        "format": "Swiss → Top 8 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/level-x-beyblade-26",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-swiss-top-cut-qbounp",
+        "source": "queuex",
+        "kind": "community",
+        "title": "Swiss + Top Cut",
+        "date": "2026-12-30",
+        "time": "20:00",
+        "url": "https://queuex.co/swiss-top-cut-qbounp",
+        "venue": "SB BLADER BATTLE STATION, Jalan Tp-1, Taman Perdana, Sungai Besar, Selangor, Malaysia",
+        "state": "Selangor",
+        "organizer": "AxKiva",
+        "format": "Swiss → Top 8 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/swiss-top-cut-qbounp",
+        "fee": "Paid"
+      },
+      {
         "id": "queuex-hoh-x-infin1xblade-1",
         "source": "queuex",
         "kind": "community",
@@ -710,6 +673,54 @@
         "format": "Swiss → Top 16 Single Elimination",
         "status": "open",
         "signup": "https://queuex.co/hoh-x-infin1xblade-1",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-endoftheyear2026",
+        "source": "queuex",
+        "kind": "community",
+        "title": "TeamEmoEnterprise EndOfTheYear 2026 Tournament",
+        "date": "2026-12-30",
+        "time": "20:30",
+        "url": "https://queuex.co/endoftheyear2026",
+        "venue": "Team Emo Enterprise, Jalan Baru, Bandar Perai Jaya, Perai, Penang, Malaysia",
+        "state": "Pulau Pinang",
+        "organizer": "TeamEmoEnterprise",
+        "format": "Swiss → Top 16 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/endoftheyear2026",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-reiplay-g3-weekly",
+        "source": "queuex",
+        "kind": "unknown",
+        "title": "REIPLAY G3 WEEKLY TOURNAMENT",
+        "date": "2026-12-30",
+        "time": "20:30",
+        "url": "https://queuex.co/reiplay-g3-weekly",
+        "venue": "Rei Play (Beyblade X), Jalan Denai Utama, Puchong, Selangor, Malaysia",
+        "state": "Selangor",
+        "organizer": "WKming",
+        "format": "Swiss → Top 16 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/reiplay-g3-weekly",
+        "fee": "Paid"
+      },
+      {
+        "id": "queuex-g3-tournament-2026",
+        "source": "queuex",
+        "kind": "unknown",
+        "title": "G3 TOURNAMENT 31 Dec 2026",
+        "date": "2026-12-31",
+        "time": "20:00",
+        "url": "https://queuex.co/g3-tournament-2026",
+        "venue": "SKYDOME BURST ARENA, Jalan Gerbang Wawasan 1, Seksyen 15, Bandar Baru Bangi, Selangor, Malaysia",
+        "state": "Selangor",
+        "organizer": "SYAZWAN",
+        "format": "Swiss → Top 8 Single Elimination",
+        "status": "open",
+        "signup": "https://queuex.co/g3-tournament-2026",
         "fee": "Paid"
       },
       {
@@ -754,8 +765,7 @@
         "url": "https://queuex.co/pvg-new-year-3",
         "venue": "Wolf Studio, Jalan 11/108c, Midfields Square East, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
         "state": "Kuala Lumpur",
-        "organizer": "PEGASUS VANGUARD",
-        "format": "Single Elimination"
+        "organizer": "PEGASUS VANGUARD"
       },
       {
         "id": "queuex-the-jankerz-20",
@@ -772,6 +782,47 @@
         "signup": "https://queuex.co/the-jankerz-20"
       },
       {
+        "id": "queuex-arena-x-gearforce-b4",
+        "source": "queuex",
+        "kind": "community",
+        "title": "AXG SAMURAI TOURNAMENT",
+        "date": "2027-01-02",
+        "time": "20:30",
+        "url": "https://queuex.co/arena-x-gearforce-b4",
+        "venue": "upstair of Dekori",
+        "organizer": "ARENA X GEARFORCE (B4)",
+        "status": "open",
+        "signup": "https://queuex.co/arena-x-gearforce-b4"
+      },
+      {
+        "id": "queuex-sba-x-ksgb-g3-2",
+        "source": "queuex",
+        "kind": "unknown",
+        "title": "SBA X KSGB G3 ELITE TOURNAMENT",
+        "date": "2027-01-03",
+        "time": "00:30",
+        "url": "https://queuex.co/sba-x-ksgb-g3-2",
+        "venue": "SKYDOME BURST ARENA, Jalan Gerbang Wawasan 1, Seksyen 15, Bandar Baru Bangi, Selangor, Malaysia",
+        "state": "Selangor",
+        "organizer": "SYAZWAN",
+        "status": "open",
+        "signup": "https://queuex.co/sba-x-ksgb-g3-2"
+      },
+      {
+        "id": "queuex-sba-x-ksgb-g3-u12-3",
+        "source": "queuex",
+        "kind": "unknown",
+        "title": "SBA X KSGB G3 U12 TOURNAMENT",
+        "date": "2027-01-03",
+        "time": "11:00",
+        "url": "https://queuex.co/sba-x-ksgb-g3-u12-3",
+        "venue": "SKYDOME BURST ARENA, Jalan Gerbang Wawasan 1, Seksyen 15, Bandar Baru Bangi, Selangor, Malaysia",
+        "state": "Selangor",
+        "organizer": "SYAZWAN",
+        "status": "open",
+        "signup": "https://queuex.co/sba-x-ksgb-g3-u12-3"
+      },
+      {
         "id": "queuex-the-jankerz-present",
         "source": "queuex",
         "kind": "community",
@@ -784,6 +835,33 @@
         "organizer": "The Jankerz",
         "status": "open",
         "signup": "https://queuex.co/the-jankerz-present"
+      },
+      {
+        "id": "queuex-swiss-top-cut-xepwmt",
+        "source": "queuex",
+        "kind": "community",
+        "title": "Swiss + Top Cut",
+        "date": "2027-01-03",
+        "time": "15:00",
+        "url": "https://queuex.co/swiss-top-cut-xepwmt",
+        "venue": "Mr. Pull TCG, Jalan Berkat 2, Taman Malim Jaya, Malacca, Malaysia",
+        "state": "Melaka",
+        "organizer": "EmoJr",
+        "status": "open",
+        "signup": "https://queuex.co/swiss-top-cut-xepwmt"
+      },
+      {
+        "id": "queuex-top-cut-18",
+        "source": "queuex",
+        "kind": "community",
+        "title": "瑞士轮 + Top Cut",
+        "date": "2027-01-03",
+        "time": "20:00",
+        "url": "https://queuex.co/top-cut-18",
+        "venue": "restaurant wan tan mee lobak",
+        "organizer": "TRD hong",
+        "status": "open",
+        "signup": "https://queuex.co/top-cut-18"
       },
       {
         "id": "queuex-novacup-30",
@@ -857,7 +935,7 @@
     ]
   },
   "other": {
-    "checked": "2026-12-28T02:13:22.272Z",
+    "checked": "2026-12-29T04:15:54.762Z",
     "events": [
       {
         "id": "atlas-2026-12-30-beyblade-x-unofficial-30-dec",
@@ -937,7 +1015,7 @@
     ]
   },
   "knights": {
-    "checked": "2026-12-28T02:13:21.298Z",
+    "checked": "2026-12-29T04:15:54.278Z",
     "events": [
       {
         "id": "xk-2026-12-19-x-knights-league-grand-final",

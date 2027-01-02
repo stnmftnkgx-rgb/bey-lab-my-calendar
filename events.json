@@ -472,51 +472,22 @@
     ]
   },
   "queuex": {
-    "checked": "2027-01-01T02:50:47.938Z",
+    "checked": "2027-01-02T02:44:02.925Z",
     "events": [
       {
-        "id": "queuex-pvg-new-year-2",
+        "id": "queuex-reiplay-new-year-1",
         "source": "queuex",
         "kind": "community",
-        "title": "PVG NEW YEAR CUP(session 2)",
-        "date": "2027-01-01",
-        "time": "14:30",
-        "url": "https://queuex.co/pvg-new-year-2",
-        "venue": "Wolf Studio, Jalan 11/108c, Midfields Square East, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-        "state": "Kuala Lumpur",
-        "organizer": "PEGASUS VANGUARD",
-        "format": "Swiss → Top 16 Single Elimination",
+        "title": "REIPLAY NEW YEAR CUP (SESSION 1)",
+        "date": "2027-01-02",
+        "time": "10:30",
+        "url": "https://queuex.co/reiplay-new-year-1",
+        "venue": "Rei Play (Beyblade X), Jalan Denai Utama, Puchong, Selangor, Malaysia",
+        "state": "Selangor",
+        "organizer": "REIPLAY (Official B4 Store)",
+        "format": "Swiss",
         "status": "open",
-        "signup": "https://queuex.co/pvg-new-year-2",
-        "fee": "Paid"
-      },
-      {
-        "id": "queuex-pvg-new-year-3",
-        "source": "queuex",
-        "kind": "community",
-        "title": "PVG NEW YEAR CUP(Grand Final)",
-        "date": "2027-01-01",
-        "time": "19:00",
-        "url": "https://queuex.co/pvg-new-year-3",
-        "venue": "Wolf Studio, Jalan 11/108c, Midfields Square East, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-        "state": "Kuala Lumpur",
-        "organizer": "PEGASUS VANGUARD",
-        "format": "Single Elimination"
-      },
-      {
-        "id": "queuex-bobo-snk-top-cut",
-        "source": "queuex",
-        "kind": "community",
-        "title": "BoBo Snk 瑞士轮 + Top Cut",
-        "date": "2027-01-01",
-        "time": "20:31",
-        "url": "https://queuex.co/bobo-snk-top-cut",
-        "venue": "堡堡莉 Bobo Station Kepong (HQ), Jalan Metro Perdana Barat 2, Taman Usahawan Kepong, 吉隆坡马来西亚",
-        "state": "Kuala Lumpur",
-        "organizer": "BoBo Snk",
-        "format": "Swiss → Top 16 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/bobo-snk-top-cut",
+        "signup": "https://queuex.co/reiplay-new-year-1",
         "fee": "Paid"
       },
       {
@@ -531,9 +502,21 @@
         "state": "Johor",
         "organizer": "The Jankerz",
         "format": "Swiss → Top 16 Single Elimination",
-        "status": "open",
-        "signup": "https://queuex.co/the-jankerz-20",
+        "status": "closed",
         "fee": "Paid"
+      },
+      {
+        "id": "queuex-reiplay-new-year-2",
+        "source": "queuex",
+        "kind": "community",
+        "title": "REIPLAY NEW YEAR CUP (SESSION 2）",
+        "date": "2027-01-02",
+        "time": "13:00",
+        "url": "https://queuex.co/reiplay-new-year-2",
+        "venue": "EkoCheras Mall, S2A-01, Jalan Cheras, Taman Mutiara Barat, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "state": "Kuala Lumpur",
+        "organizer": "REIPLAY (Official B4 Store)",
+        "format": "Swiss"
       },
       {
         "id": "queuex-stella-toy-house-g3",
@@ -550,6 +533,32 @@
         "status": "open",
         "signup": "https://queuex.co/stella-toy-house-g3",
         "fee": "Paid"
+      },
+      {
+        "id": "queuex-reiplay-new-year-3",
+        "source": "queuex",
+        "kind": "community",
+        "title": "REIPLAY NEW YEAR CUP (SESSION 3)",
+        "date": "2027-01-02",
+        "time": "16:00",
+        "url": "https://queuex.co/reiplay-new-year-3",
+        "venue": "EkoCheras Mall, S2A-01, Jalan Cheras, Taman Mutiara Barat, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "state": "Kuala Lumpur",
+        "organizer": "REIPLAY (Official B4 Store)",
+        "format": "Swiss"
+      },
+      {
+        "id": "queuex-reiplay-new-year-4",
+        "source": "queuex",
+        "kind": "community",
+        "title": "REIPLAY NEW YEAR CUP (SESSION 4）",
+        "date": "2027-01-02",
+        "time": "18:30",
+        "url": "https://queuex.co/reiplay-new-year-4",
+        "venue": "EkoCheras Mall, S2A-01, Jalan Cheras, Taman Mutiara Barat, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "state": "Kuala Lumpur",
+        "organizer": "REIPLAY (Official B4 Store)",
+        "format": "Swiss"
       },
       {
         "id": "queuex-arena-x-gearforce-b4",
@@ -581,6 +590,19 @@
         "status": "open",
         "signup": "https://queuex.co/road-to-gp-20-2",
         "fee": "Paid"
+      },
+      {
+        "id": "queuex-reiplay-new-year-32",
+        "source": "queuex",
+        "kind": "community",
+        "title": "REIPLAY NEW YEAR CUP FINAL TOP 32",
+        "date": "2027-01-02",
+        "time": "20:45",
+        "url": "https://queuex.co/reiplay-new-year-32",
+        "venue": "EkoCheras Mall, S2A-01, Jalan Cheras, Taman Mutiara Barat, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "state": "Kuala Lumpur",
+        "organizer": "REIPLAY (Official B4 Store)",
+        "format": "Single Elimination"
       },
       {
         "id": "queuex-kamikami-x-infin1x",
@@ -724,6 +746,20 @@
         "fee": "Paid"
       },
       {
+        "id": "queuex-isekai-hobby-kl-g3-3",
+        "source": "queuex",
+        "kind": "community",
+        "title": "ISEKAI HOBBY KL UNOFFICIAL BEYBLADE TOURNAMENT",
+        "date": "2027-01-03",
+        "time": "20:00",
+        "url": "https://queuex.co/isekai-hobby-kl-g3-3",
+        "venue": "GM3A-25,26,27 GMBB, No. 2, Jalan Robertson, Bukit Bintang, 50150 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur",
+        "state": "Kuala Lumpur",
+        "organizer": "isekai hobby KL",
+        "status": "open",
+        "signup": "https://queuex.co/isekai-hobby-kl-g3-3"
+      },
+      {
         "id": "queuex-top-cut-18",
         "source": "queuex",
         "kind": "community",
@@ -733,10 +769,8 @@
         "url": "https://queuex.co/top-cut-18",
         "venue": "restaurant wan tan mee lobak",
         "organizer": "TRD hong",
-        "format": "Swiss → Top 16 Single Elimination",
         "status": "open",
-        "signup": "https://queuex.co/top-cut-18",
-        "fee": "Paid"
+        "signup": "https://queuex.co/top-cut-18"
       },
       {
         "id": "queuex-novacup-30",
@@ -749,10 +783,8 @@
         "venue": "PinKKA BEYBLADE Tournament, Persiaran Impian Indah, Taman Impian Indah, Seri Kembangan, Selangor, Malaysia",
         "state": "Selangor",
         "organizer": "Novacup",
-        "format": "Swiss → Top 16 Single Elimination",
         "status": "open",
-        "signup": "https://queuex.co/novacup-30",
-        "fee": "Paid"
+        "signup": "https://queuex.co/novacup-30"
       },
       {
         "id": "queuex-0401-pvg-casual",
@@ -838,6 +870,33 @@
         "signup": "https://queuex.co/x-trilogy-cup-yeng-3"
       },
       {
+        "id": "queuex-beyblade-x-6",
+        "source": "queuex",
+        "kind": "community",
+        "title": "🗡️BEYBLADE X TOURNAMENT — SABER GATE × KWOK JING🛡️",
+        "date": "2027-01-07",
+        "time": "20:00",
+        "url": "https://queuex.co/beyblade-x-6",
+        "venue": "KWOK JING",
+        "organizer": "Saber Gate Clan Klang Valley",
+        "status": "open",
+        "signup": "https://queuex.co/beyblade-x-6"
+      },
+      {
+        "id": "queuex-bobo-8127",
+        "source": "queuex",
+        "kind": "community",
+        "title": "BOBO 8/1/27",
+        "date": "2027-01-08",
+        "time": "20:30",
+        "url": "https://queuex.co/bobo-8127",
+        "venue": "堡堡莉 Bobo Station Kepong (HQ), Jalan Metro Perdana Barat 2, Taman Usahawan Kepong, 吉隆坡马来西亚",
+        "state": "Kuala Lumpur",
+        "organizer": "EMO Ω Omega",
+        "status": "open",
+        "signup": "https://queuex.co/bobo-8127"
+      },
+      {
         "id": "queuex-legend-of-bison",
         "source": "queuex",
         "kind": "community",
@@ -868,7 +927,7 @@
     ]
   },
   "other": {
-    "checked": "2027-01-01T02:50:48.782Z",
+    "checked": "2027-01-02T02:44:02.833Z",
     "events": [
       {
         "id": "atlas-2027-01-06-beyblade-x-official-g3-event-6-jan-2027",
@@ -1068,7 +1127,7 @@
     ]
   },
   "knights": {
-    "checked": "2027-01-01T02:50:48.085Z",
+    "checked": "2027-01-02T02:44:02.394Z",
     "events": [
       {
         "id": "xk-2026-12-19-x-knights-league-grand-final",
